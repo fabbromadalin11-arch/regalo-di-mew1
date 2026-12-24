@@ -10,6 +10,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Riordina i file
         run: |
+          unzip -o mew-file-telefono.zip
           mkdir -p www/icons assets
           mv index.html manifest.webmanifest sw.js www/
           mv icon-192.png icon-512.png icon-180.png maskable-512.png favicon.png www/icons/
